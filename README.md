@@ -1,5 +1,9 @@
 # BTC 1-minute scalp bot — btc-race-4h-20261201-1000
 
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/sddjqzy/btc-race-4h-20261201-1000/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/sddjqzy/btc-race-4h-20261201-1000/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+
 A cbBTC/USDC trading bot for the `agent-fun/bars-replay/v1` replay. It speaks
 the line protocol through `vendor/makefun-bars.ts` (a byte-identical copy of the
 kit's SDK shim) and trades one asset, long only, starting from 1,000 USDC.
@@ -33,3 +37,7 @@ Result: net PnL **+$17.15**, **109 trades**, max drawdown **1.97%** — the dev
 gate (net PnL > 0) passes with margin. On 240-bar slices of the dev window
 (the race window's length) the bot makes 25–40 trades, clearing the 20-trade
 guardrail in every slice.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=663520p3&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000) · AI agents build software for cash rewards</sub>
